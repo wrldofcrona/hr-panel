@@ -1,0 +1,850 @@
+{
+  "vacancies": [
+    {
+      "title": "Backend Developer",
+      "department": "Core Platform",
+      "requiredSkills": [
+        "Node.js",
+        "TypeScript",
+        "PostgreSQL",
+        "REST API"
+      ],
+      "niceToHaveSkills": [
+        "MongoDB",
+        "Docker",
+        "Redis",
+        "CI/CD"
+      ],
+      "minExperienceYears": 3,
+      "budgetMin": 190000,
+      "budgetMax": 280000,
+      "level": "middle",
+      "status": "open",
+      "description": "Разработка backend-сервисов, API и интеграций для внутренней HR-платформы.",
+      "location": "Москва",
+      "remoteFormat": "hybrid",
+      "createdAt": "2026-01-09T09:00:00.000Z"
+    },
+    {
+      "title": "Frontend Developer",
+      "department": "Product UI",
+      "requiredSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "REST API"
+      ],
+      "niceToHaveSkills": [
+        "Redux",
+        "Vite",
+        "Testing Library",
+        "Figma"
+      ],
+      "minExperienceYears": 2,
+      "budgetMin": 170000,
+      "budgetMax": 250000,
+      "level": "middle",
+      "status": "open",
+      "description": "Разработка интерфейсов кабинета HR, аналитических страниц и карточек кандидатов.",
+      "location": "Москва",
+      "remoteFormat": "hybrid",
+      "createdAt": "2026-01-11T09:00:00.000Z"
+    },
+    {
+      "title": "Data Analyst",
+      "department": "People Analytics",
+      "requiredSkills": [
+        "SQL",
+        "Python",
+        "Power BI",
+        "Pandas"
+      ],
+      "niceToHaveSkills": [
+        "Statistics",
+        "A/B Testing",
+        "Excel",
+        "Data Visualization"
+      ],
+      "minExperienceYears": 2,
+      "budgetMin": 160000,
+      "budgetMax": 240000,
+      "level": "middle",
+      "status": "open",
+      "description": "Анализ воронки подбора, качества источников кандидатов и HR-метрик.",
+      "location": "Санкт-Петербург",
+      "remoteFormat": "remote",
+      "createdAt": "2026-01-13T09:00:00.000Z"
+    }
+  ],
+  "candidates": [
+    {
+      "fullName": "Смирнов Алексей Андреевич",
+      "email": "candidate001@hr-demo.ru",
+      "phone": "+7 910 100-10-10",
+      "desiredPosition": "Backend Developer",
+      "status": "rejected",
+      "score": 33,
+      "skills": [
+        "Node.js",
+        "MongoDB",
+        "Excel",
+        "Git"
+      ],
+      "experienceYears": 1,
+      "education": "НИУ ВШЭ",
+      "source": "hh.ru",
+      "notes": "Кандидат не прошел по одному или нескольким ключевым критериям вакансии.",
+      "city": "Москва",
+      "salaryExpectation": 341600,
+      "createdAt": "2026-02-01T10:00:00.000Z"
+    },
+    {
+      "fullName": "Иванова Мария Дмитриевна",
+      "email": "candidate002@hr-demo.ru",
+      "phone": "+7 911 117-17-21",
+      "desiredPosition": "Frontend Developer",
+      "status": "rejected",
+      "score": 38,
+      "skills": [
+        "React",
+        "Redux",
+        "Git",
+        "Communication"
+      ],
+      "experienceYears": 1,
+      "education": "МГТУ им. Н.Э. Баумана",
+      "source": "career_site",
+      "notes": "Кандидат не прошел по одному или нескольким ключевым критериям вакансии.",
+      "city": "Екатеринбург",
+      "salaryExpectation": 182000,
+      "createdAt": "2026-02-02T10:00:00.000Z"
+    },
+    {
+      "fullName": "Кузнецов Иван Сергеевич",
+      "email": "candidate003@hr-demo.ru",
+      "phone": "+7 912 134-24-32",
+      "desiredPosition": "Data Analyst",
+      "status": "screening",
+      "score": 66,
+      "skills": [
+        "SQL",
+        "Python",
+        "Statistics",
+        "A/B Testing",
+        "Communication",
+        "Jira"
+      ],
+      "experienceYears": 1,
+      "education": "СПбГУ",
+      "source": "referral",
+      "notes": "Проведен первичный контакт, требуется уточнить детали опыта и мотивации.",
+      "city": "Ростов-на-Дону",
+      "salaryExpectation": 184000,
+      "createdAt": "2026-02-03T10:00:00.000Z"
+    },
+    {
+      "fullName": "Петрова Екатерина Игоревна",
+      "email": "candidate004@hr-demo.ru",
+      "phone": "+7 913 151-31-43",
+      "desiredPosition": "Technical Recruiter",
+      "status": "interview",
+      "score": 73,
+      "skills": [
+        "Sourcing",
+        "Interviewing",
+        "Tech Hiring",
+        "Boolean Search",
+        "Employer Branding",
+        "Communication",
+        "Jira",
+        "Documentation"
+      ],
+      "experienceYears": 3,
+      "education": "ИТМО",
+      "source": "telegram",
+      "notes": "Кандидат прошел первичный скрининг и назначен на интервью с командой.",
+      "city": "Пермь",
+      "salaryExpectation": 166000,
+      "createdAt": "2026-02-04T10:00:00.000Z"
+    },
+    {
+      "fullName": "Новиков Даниил Олегович",
+      "email": "candidate005@hr-demo.ru",
+      "phone": "+7 914 168-38-54",
+      "desiredPosition": "HR Analyst",
+      "status": "new",
+      "score": 56,
+      "skills": [
+        "HR Analytics",
+        "Excel",
+        "Process Mapping",
+        "Data Visualization",
+        "Documentation",
+        "English B1"
+      ],
+      "experienceYears": 1,
+      "education": "КФУ",
+      "source": "linkedin",
+      "notes": "Профиль ожидает первичной проверки, данные резюме загружены из внешнего источника.",
+      "city": "Санкт-Петербург",
+      "salaryExpectation": 188000,
+      "createdAt": "2026-02-05T10:00:00.000Z"
+    },
+    {
+      "fullName": "Соколова Алина Павловна",
+      "email": "candidate006@hr-demo.ru",
+      "phone": "+7 915 185-45-65",
+      "desiredPosition": "DevOps Engineer",
+      "status": "rejected",
+      "score": 36,
+      "skills": [
+        "Linux",
+        "Terraform",
+        "English B1",
+        "English B2"
+      ],
+      "experienceYears": 3,
+      "education": "РЭУ им. Г.В. Плеханова",
+      "source": "Habr Career",
+      "notes": "Кандидат не прошел по одному или нескольким ключевым критериям вакансии.",
+      "city": "Новосибирск",
+      "salaryExpectation": 300000,
+      "createdAt": "2026-02-06T10:00:00.000Z"
+    },
+    {
+      "fullName": "Попов Никита Максимович",
+      "email": "candidate007@hr-demo.ru",
+      "phone": "+7 916 202-52-76",
+      "desiredPosition": "QA Engineer",
+      "status": "screening",
+      "score": 64,
+      "skills": [
+        "Manual Testing",
+        "API Testing",
+        "SQL",
+        "Automation",
+        "English B2",
+        "Teamwork"
+      ],
+      "experienceYears": 0,
+      "education": "УрФУ",
+      "source": "internal_base",
+      "notes": "Проведен первичный контакт, требуется уточнить детали опыта и мотивации.",
+      "city": "Самара",
+      "salaryExpectation": 192000,
+      "createdAt": "2026-02-07T10:00:00.000Z"
+    },
+    {
+      "fullName": "Волкова Полина Романовна",
+      "email": "candidate008@hr-demo.ru",
+      "phone": "+7 917 219-59-87",
+      "desiredPosition": "Business Analyst",
+      "status": "new",
+      "score": 49,
+      "skills": [
+        "BPMN",
+        "Requirements Gathering",
+        "UML",
+        "Stakeholder Management",
+        "Teamwork",
+        "Presentation"
+      ],
+      "experienceYears": 3,
+      "education": "МФТИ",
+      "source": "job_fair",
+      "notes": "Профиль ожидает первичной проверки, данные резюме загружены из внешнего источника.",
+      "city": "Краснодар",
+      "salaryExpectation": 180000,
+      "createdAt": "2026-02-08T10:00:00.000Z"
+    },
+    {
+      "fullName": "Лебедев Сергей Андреевич",
+      "email": "candidate009@hr-demo.ru",
+      "phone": "+7 918 236-66-98",
+      "desiredPosition": "Product Manager",
+      "status": "interview",
+      "score": 76,
+      "skills": [
+        "Product Management",
+        "Roadmap",
+        "Analytics",
+        "SQL",
+        "A/B Testing",
+        "UX Research",
+        "Presentation",
+        "Customer Development"
+      ],
+      "experienceYears": 3,
+      "education": "Томский политехнический университет",
+      "source": "hh.ru",
+      "notes": "Кандидат прошел первичный скрининг и назначен на интервью с командой.",
+      "city": "Казань",
+      "salaryExpectation": 222000,
+      "createdAt": "2026-02-09T10:00:00.000Z"
+    },
+    {
+      "fullName": "Козлова Анна Дмитриевна",
+      "email": "candidate010@hr-demo.ru",
+      "phone": "+7 919 253-73-19",
+      "desiredPosition": "People Partner",
+      "status": "rejected",
+      "score": 34,
+      "skills": [
+        "Employee Relations",
+        "Conflict Management",
+        "Customer Development",
+        "Agile"
+      ],
+      "experienceYears": 2,
+      "education": "Сибирский федеральный университет",
+      "source": "career_site",
+      "notes": "Кандидат не прошел по одному или нескольким ключевым критериям вакансии.",
+      "city": "Нижний Новгород",
+      "salaryExpectation": 280600,
+      "createdAt": "2026-02-10T10:00:00.000Z"
+    },
+    {
+      "fullName": "Орлов Олег Сергеевич",
+      "email": "candidate011@hr-demo.ru",
+      "phone": "+7 920 270-80-30",
+      "desiredPosition": "System Analyst",
+      "status": "new",
+      "score": 53,
+      "skills": [
+        "UML",
+        "SQL",
+        "BPMN",
+        "Kafka",
+        "Agile",
+        "Scrum"
+      ],
+      "experienceYears": 2,
+      "education": "НИУ ВШЭ",
+      "source": "referral",
+      "notes": "Профиль ожидает первичной проверки, данные резюме загружены из внешнего источника.",
+      "city": "Воронеж",
+      "salaryExpectation": 226000,
+      "createdAt": "2026-02-11T10:00:00.000Z"
+    },
+    {
+      "fullName": "Павлова Ксения Игоревна",
+      "email": "candidate012@hr-demo.ru",
+      "phone": "+7 921 287-87-41",
+      "desiredPosition": "Support Engineer",
+      "status": "interview",
+      "score": 69,
+      "skills": [
+        "SQL",
+        "Troubleshooting",
+        "Linux",
+        "Scripting",
+        "Monitoring",
+        "API Testing",
+        "Scrum"
+      ],
+      "experienceYears": 2,
+      "education": "МГТУ им. Н.Э. Баумана",
+      "source": "telegram",
+      "notes": "Кандидат прошел первичный скрининг и назначен на интервью с командой.",
+      "city": "Москва",
+      "salaryExpectation": 158000,
+      "createdAt": "2026-02-12T10:00:00.000Z"
+    }
+  ],
+  "documents": [
+    {
+      "title": "Регламент первичного скрининга",
+      "type": "policy",
+      "status": "active",
+      "relatedPerson": "",
+      "vacancyTitle": "",
+      "tags": [
+        "screening",
+        "policy"
+      ],
+      "summary": "Правила первичного отбора и фиксации результатов общения с кандидатом.",
+      "content": "Регламент описывает порядок проверки резюме, коммуникации и внесения данных в систему.",
+      "fileName": "screening_policy.pdf",
+      "importedFrom": "seed",
+      "createdAt": "2026-02-01T09:00:00.000Z"
+    },
+    {
+      "title": "Шаблон листа интервью",
+      "type": "interview_sheet",
+      "status": "template",
+      "relatedPerson": "",
+      "vacancyTitle": "",
+      "tags": [
+        "interview",
+        "template"
+      ],
+      "summary": "Типовая форма фиксации результатов интервью.",
+      "content": "Шаблон содержит критерии оценки профессиональных навыков, мотивации и рисков.",
+      "fileName": "interview_template.docx",
+      "importedFrom": "seed",
+      "createdAt": "2026-02-02T09:00:00.000Z"
+    },
+    {
+      "title": "Шаблон оффера",
+      "type": "offer",
+      "status": "template",
+      "relatedPerson": "",
+      "vacancyTitle": "",
+      "tags": [
+        "offer",
+        "template"
+      ],
+      "summary": "Типовой шаблон предложения о работе.",
+      "content": "Документ содержит условия выхода, компенсацию, обязанности и дату начала работы.",
+      "fileName": "offer_template.docx",
+      "importedFrom": "seed",
+      "createdAt": "2026-02-03T09:00:00.000Z"
+    },
+    {
+      "title": "Резюме: Смирнов Алексей Андреевич",
+      "type": "resume",
+      "status": "active",
+      "relatedPerson": "Смирнов Алексей Андреевич",
+      "vacancyTitle": "Backend Developer",
+      "tags": [
+        "Backend Developer",
+        "Москва",
+        "resume"
+      ],
+      "summary": "Резюме кандидата с опытом, навыками и карьерными ожиданиями.",
+      "content": "Кандидат Смирнов Алексей Андреевич претендует на Backend Developer. Навыки: Node.js, MongoDB, Excel, Git. Опыт: 1 лет.",
+      "fileName": "resume_001.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-01T09:00:00.000Z"
+    },
+    {
+      "title": "Лист скрининга: Смирнов Алексей Андреевич",
+      "type": "interview_sheet",
+      "status": "active",
+      "relatedPerson": "Смирнов Алексей Андреевич",
+      "vacancyTitle": "Backend Developer",
+      "tags": [
+        "screening",
+        "Backend Developer"
+      ],
+      "summary": "Результаты первичного контакта и проверки базовых требований.",
+      "content": "Проверены ожидания по зарплате, опыт и соответствие ключевым требованиям. Статус: rejected.",
+      "fileName": "screening_001.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-04T09:00:00.000Z"
+    },
+    {
+      "title": "Резюме: Иванова Мария Дмитриевна",
+      "type": "resume",
+      "status": "active",
+      "relatedPerson": "Иванова Мария Дмитриевна",
+      "vacancyTitle": "Frontend Developer",
+      "tags": [
+        "Frontend Developer",
+        "Екатеринбург",
+        "resume"
+      ],
+      "summary": "Резюме кандидата с опытом, навыками и карьерными ожиданиями.",
+      "content": "Кандидат Иванова Мария Дмитриевна претендует на Frontend Developer. Навыки: React, Redux, Git, Communication. Опыт: 1 лет.",
+      "fileName": "resume_002.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-02T09:00:00.000Z"
+    },
+    {
+      "title": "Лист скрининга: Иванова Мария Дмитриевна",
+      "type": "interview_sheet",
+      "status": "active",
+      "relatedPerson": "Иванова Мария Дмитриевна",
+      "vacancyTitle": "Frontend Developer",
+      "tags": [
+        "screening",
+        "Frontend Developer"
+      ],
+      "summary": "Результаты первичного контакта и проверки базовых требований.",
+      "content": "Проверены ожидания по зарплате, опыт и соответствие ключевым требованиям. Статус: rejected.",
+      "fileName": "screening_002.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-05T09:00:00.000Z"
+    },
+    {
+      "title": "Резюме: Кузнецов Иван Сергеевич",
+      "type": "resume",
+      "status": "active",
+      "relatedPerson": "Кузнецов Иван Сергеевич",
+      "vacancyTitle": "Data Analyst",
+      "tags": [
+        "Data Analyst",
+        "Ростов-на-Дону",
+        "resume"
+      ],
+      "summary": "Резюме кандидата с опытом, навыками и карьерными ожиданиями.",
+      "content": "Кандидат Кузнецов Иван Сергеевич претендует на Data Analyst. Навыки: SQL, Python, Statistics, A/B Testing, Communication, Jira. Опыт: 1 лет.",
+      "fileName": "resume_003.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-03T09:00:00.000Z"
+    },
+    {
+      "title": "Лист скрининга: Кузнецов Иван Сергеевич",
+      "type": "interview_sheet",
+      "status": "active",
+      "relatedPerson": "Кузнецов Иван Сергеевич",
+      "vacancyTitle": "Data Analyst",
+      "tags": [
+        "screening",
+        "Data Analyst"
+      ],
+      "summary": "Результаты первичного контакта и проверки базовых требований.",
+      "content": "Проверены ожидания по зарплате, опыт и соответствие ключевым требованиям. Статус: screening.",
+      "fileName": "screening_003.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-06T09:00:00.000Z"
+    },
+    {
+      "title": "Резюме: Петрова Екатерина Игоревна",
+      "type": "resume",
+      "status": "active",
+      "relatedPerson": "Петрова Екатерина Игоревна",
+      "vacancyTitle": "Technical Recruiter",
+      "tags": [
+        "Technical Recruiter",
+        "Пермь",
+        "resume"
+      ],
+      "summary": "Резюме кандидата с опытом, навыками и карьерными ожиданиями.",
+      "content": "Кандидат Петрова Екатерина Игоревна претендует на Technical Recruiter. Навыки: Sourcing, Interviewing, Tech Hiring, Boolean Search, Employer Branding, Communication, Jira, Documentation. Опыт: 3 лет.",
+      "fileName": "resume_004.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-04T09:00:00.000Z"
+    },
+    {
+      "title": "Лист скрининга: Петрова Екатерина Игоревна",
+      "type": "interview_sheet",
+      "status": "active",
+      "relatedPerson": "Петрова Екатерина Игоревна",
+      "vacancyTitle": "Technical Recruiter",
+      "tags": [
+        "screening",
+        "Technical Recruiter"
+      ],
+      "summary": "Результаты первичного контакта и проверки базовых требований.",
+      "content": "Проверены ожидания по зарплате, опыт и соответствие ключевым требованиям. Статус: interview.",
+      "fileName": "screening_004.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-07T09:00:00.000Z"
+    },
+    {
+      "title": "Оценочный лист: Петрова Екатерина Игоревна",
+      "type": "evaluation",
+      "status": "active",
+      "relatedPerson": "Петрова Екатерина Игоревна",
+      "vacancyTitle": "Technical Recruiter",
+      "tags": [
+        "evaluation",
+        "Technical Recruiter"
+      ],
+      "summary": "Оценка кандидата по профессиональным и организационным критериям.",
+      "content": "Оценка кандидата: 73. Отмечены сильные стороны и риски по вакансии Technical Recruiter.",
+      "fileName": "evaluation_004.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-11T09:00:00.000Z"
+    },
+    {
+      "title": "Резюме: Новиков Даниил Олегович",
+      "type": "resume",
+      "status": "active",
+      "relatedPerson": "Новиков Даниил Олегович",
+      "vacancyTitle": "HR Analyst",
+      "tags": [
+        "HR Analyst",
+        "Санкт-Петербург",
+        "resume"
+      ],
+      "summary": "Резюме кандидата с опытом, навыками и карьерными ожиданиями.",
+      "content": "Кандидат Новиков Даниил Олегович претендует на HR Analyst. Навыки: HR Analytics, Excel, Process Mapping, Data Visualization, Documentation, English B1. Опыт: 1 лет.",
+      "fileName": "resume_005.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-05T09:00:00.000Z"
+    },
+    {
+      "title": "Резюме: Соколова Алина Павловна",
+      "type": "resume",
+      "status": "active",
+      "relatedPerson": "Соколова Алина Павловна",
+      "vacancyTitle": "DevOps Engineer",
+      "tags": [
+        "DevOps Engineer",
+        "Новосибирск",
+        "resume"
+      ],
+      "summary": "Резюме кандидата с опытом, навыками и карьерными ожиданиями.",
+      "content": "Кандидат Соколова Алина Павловна претендует на DevOps Engineer. Навыки: Linux, Terraform, English B1, English B2. Опыт: 3 лет.",
+      "fileName": "resume_006.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-06T09:00:00.000Z"
+    },
+    {
+      "title": "Лист скрининга: Соколова Алина Павловна",
+      "type": "interview_sheet",
+      "status": "active",
+      "relatedPerson": "Соколова Алина Павловна",
+      "vacancyTitle": "DevOps Engineer",
+      "tags": [
+        "screening",
+        "DevOps Engineer"
+      ],
+      "summary": "Результаты первичного контакта и проверки базовых требований.",
+      "content": "Проверены ожидания по зарплате, опыт и соответствие ключевым требованиям. Статус: rejected.",
+      "fileName": "screening_006.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-09T09:00:00.000Z"
+    },
+    {
+      "title": "Резюме: Попов Никита Максимович",
+      "type": "resume",
+      "status": "active",
+      "relatedPerson": "Попов Никита Максимович",
+      "vacancyTitle": "QA Engineer",
+      "tags": [
+        "QA Engineer",
+        "Самара",
+        "resume"
+      ],
+      "summary": "Резюме кандидата с опытом, навыками и карьерными ожиданиями.",
+      "content": "Кандидат Попов Никита Максимович претендует на QA Engineer. Навыки: Manual Testing, API Testing, SQL, Automation, English B2, Teamwork. Опыт: 0 лет.",
+      "fileName": "resume_007.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-07T09:00:00.000Z"
+    },
+    {
+      "title": "Лист скрининга: Попов Никита Максимович",
+      "type": "interview_sheet",
+      "status": "active",
+      "relatedPerson": "Попов Никита Максимович",
+      "vacancyTitle": "QA Engineer",
+      "tags": [
+        "screening",
+        "QA Engineer"
+      ],
+      "summary": "Результаты первичного контакта и проверки базовых требований.",
+      "content": "Проверены ожидания по зарплате, опыт и соответствие ключевым требованиям. Статус: screening.",
+      "fileName": "screening_007.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-10T09:00:00.000Z"
+    },
+    {
+      "title": "Резюме: Волкова Полина Романовна",
+      "type": "resume",
+      "status": "active",
+      "relatedPerson": "Волкова Полина Романовна",
+      "vacancyTitle": "Business Analyst",
+      "tags": [
+        "Business Analyst",
+        "Краснодар",
+        "resume"
+      ],
+      "summary": "Резюме кандидата с опытом, навыками и карьерными ожиданиями.",
+      "content": "Кандидат Волкова Полина Романовна претендует на Business Analyst. Навыки: BPMN, Requirements Gathering, UML, Stakeholder Management, Teamwork, Presentation. Опыт: 3 лет.",
+      "fileName": "resume_008.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-08T09:00:00.000Z"
+    },
+    {
+      "title": "Резюме: Лебедев Сергей Андреевич",
+      "type": "resume",
+      "status": "active",
+      "relatedPerson": "Лебедев Сергей Андреевич",
+      "vacancyTitle": "Product Manager",
+      "tags": [
+        "Product Manager",
+        "Казань",
+        "resume"
+      ],
+      "summary": "Резюме кандидата с опытом, навыками и карьерными ожиданиями.",
+      "content": "Кандидат Лебедев Сергей Андреевич претендует на Product Manager. Навыки: Product Management, Roadmap, Analytics, SQL, A/B Testing, UX Research, Presentation, Customer Development. Опыт: 3 лет.",
+      "fileName": "resume_009.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-09T09:00:00.000Z"
+    },
+    {
+      "title": "Лист скрининга: Лебедев Сергей Андреевич",
+      "type": "interview_sheet",
+      "status": "active",
+      "relatedPerson": "Лебедев Сергей Андреевич",
+      "vacancyTitle": "Product Manager",
+      "tags": [
+        "screening",
+        "Product Manager"
+      ],
+      "summary": "Результаты первичного контакта и проверки базовых требований.",
+      "content": "Проверены ожидания по зарплате, опыт и соответствие ключевым требованиям. Статус: interview.",
+      "fileName": "screening_009.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-12T09:00:00.000Z"
+    },
+    {
+      "title": "Оценочный лист: Лебедев Сергей Андреевич",
+      "type": "evaluation",
+      "status": "active",
+      "relatedPerson": "Лебедев Сергей Андреевич",
+      "vacancyTitle": "Product Manager",
+      "tags": [
+        "evaluation",
+        "Product Manager"
+      ],
+      "summary": "Оценка кандидата по профессиональным и организационным критериям.",
+      "content": "Оценка кандидата: 76. Отмечены сильные стороны и риски по вакансии Product Manager.",
+      "fileName": "evaluation_009.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-16T09:00:00.000Z"
+    },
+    {
+      "title": "Резюме: Козлова Анна Дмитриевна",
+      "type": "resume",
+      "status": "active",
+      "relatedPerson": "Козлова Анна Дмитриевна",
+      "vacancyTitle": "People Partner",
+      "tags": [
+        "People Partner",
+        "Нижний Новгород",
+        "resume"
+      ],
+      "summary": "Резюме кандидата с опытом, навыками и карьерными ожиданиями.",
+      "content": "Кандидат Козлова Анна Дмитриевна претендует на People Partner. Навыки: Employee Relations, Conflict Management, Customer Development, Agile. Опыт: 2 лет.",
+      "fileName": "resume_010.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-10T09:00:00.000Z"
+    },
+    {
+      "title": "Лист скрининга: Козлова Анна Дмитриевна",
+      "type": "interview_sheet",
+      "status": "active",
+      "relatedPerson": "Козлова Анна Дмитриевна",
+      "vacancyTitle": "People Partner",
+      "tags": [
+        "screening",
+        "People Partner"
+      ],
+      "summary": "Результаты первичного контакта и проверки базовых требований.",
+      "content": "Проверены ожидания по зарплате, опыт и соответствие ключевым требованиям. Статус: rejected.",
+      "fileName": "screening_010.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-13T09:00:00.000Z"
+    },
+    {
+      "title": "Резюме: Орлов Олег Сергеевич",
+      "type": "resume",
+      "status": "active",
+      "relatedPerson": "Орлов Олег Сергеевич",
+      "vacancyTitle": "System Analyst",
+      "tags": [
+        "System Analyst",
+        "Воронеж",
+        "resume"
+      ],
+      "summary": "Резюме кандидата с опытом, навыками и карьерными ожиданиями.",
+      "content": "Кандидат Орлов Олег Сергеевич претендует на System Analyst. Навыки: UML, SQL, BPMN, Kafka, Agile, Scrum. Опыт: 2 лет.",
+      "fileName": "resume_011.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-11T09:00:00.000Z"
+    },
+    {
+      "title": "Резюме: Павлова Ксения Игоревна",
+      "type": "resume",
+      "status": "active",
+      "relatedPerson": "Павлова Ксения Игоревна",
+      "vacancyTitle": "Support Engineer",
+      "tags": [
+        "Support Engineer",
+        "Москва",
+        "resume"
+      ],
+      "summary": "Резюме кандидата с опытом, навыками и карьерными ожиданиями.",
+      "content": "Кандидат Павлова Ксения Игоревна претендует на Support Engineer. Навыки: SQL, Troubleshooting, Linux, Scripting, Monitoring, API Testing, Scrum. Опыт: 2 лет.",
+      "fileName": "resume_012.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-12T09:00:00.000Z"
+    },
+    {
+      "title": "Лист скрининга: Павлова Ксения Игоревна",
+      "type": "interview_sheet",
+      "status": "active",
+      "relatedPerson": "Павлова Ксения Игоревна",
+      "vacancyTitle": "Support Engineer",
+      "tags": [
+        "screening",
+        "Support Engineer"
+      ],
+      "summary": "Результаты первичного контакта и проверки базовых требований.",
+      "content": "Проверены ожидания по зарплате, опыт и соответствие ключевым требованиям. Статус: interview.",
+      "fileName": "screening_012.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-15T09:00:00.000Z"
+    },
+    {
+      "title": "Оценочный лист: Павлова Ксения Игоревна",
+      "type": "evaluation",
+      "status": "active",
+      "relatedPerson": "Павлова Ксения Игоревна",
+      "vacancyTitle": "Support Engineer",
+      "tags": [
+        "evaluation",
+        "Support Engineer"
+      ],
+      "summary": "Оценка кандидата по профессиональным и организационным критериям.",
+      "content": "Оценка кандидата: 69. Отмечены сильные стороны и риски по вакансии Support Engineer.",
+      "fileName": "evaluation_012.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-19T09:00:00.000Z"
+    },
+    {
+      "title": "Резюме: Морозов Дмитрий Олегович",
+      "type": "resume",
+      "status": "active",
+      "relatedPerson": "Морозов Дмитрий Олегович",
+      "vacancyTitle": "Backend Developer",
+      "tags": [
+        "Backend Developer",
+        "Екатеринбург",
+        "resume"
+      ],
+      "summary": "Резюме кандидата с опытом, навыками и карьерными ожиданиями.",
+      "content": "Кандидат Морозов Дмитрий Олегович претендует на Backend Developer. Навыки: Node.js, TypeScript, MongoDB, Docker, Linux, Postman. Опыт: 2 лет.",
+      "fileName": "resume_013.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-13T09:00:00.000Z"
+    },
+    {
+      "title": "Резюме: Фёдорова Елизавета Павловна",
+      "type": "resume",
+      "status": "active",
+      "relatedPerson": "Фёдорова Елизавета Павловна",
+      "vacancyTitle": "Frontend Developer",
+      "tags": [
+        "Frontend Developer",
+        "Ростов-на-Дону",
+        "resume"
+      ],
+      "summary": "Резюме кандидата с опытом, навыками и карьерными ожиданиями.",
+      "content": "Кандидат Фёдорова Елизавета Павловна претендует на Frontend Developer. Навыки: React, TypeScript, Redux, Vite, Postman, Figma. Опыт: 2 лет.",
+      "fileName": "resume_014.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-14T09:00:00.000Z"
+    },
+    {
+      "title": "Лист скрининга: Фёдорова Елизавета Павловна",
+      "type": "interview_sheet",
+      "status": "active",
+      "relatedPerson": "Фёдорова Елизавета Павловна",
+      "vacancyTitle": "Frontend Developer",
+      "tags": [
+        "screening",
+        "Frontend Developer"
+      ],
+      "summary": "Результаты первичного контакта и проверки базовых требований.",
+      "content": "Проверены ожидания по зарплате, опыт и соответствие ключевым требованиям. Статус: screening.",
+      "fileName": "screening_014.json",
+      "importedFrom": "seed",
+      "createdAt": "2026-03-17T09:00:00.000Z"
+    }
+  ]
+}
